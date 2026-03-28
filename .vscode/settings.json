@@ -1,0 +1,11 @@
+// {
+//     "python.analysis.extraPaths": [
+//         "C:/maya-stubs" 
+//     ],
+//     "python.autoComplete.extraPaths":[
+//         "C:/maya-stubs"
+//     ],
+//     "python.analysis.stubPath": "C:/maya-stubs",
+//     "python.analysis.typeCheckingMode": "basic",
+//     "python.languageServer": "Pylance"
+// }
